@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="274" viewBox="0 0 860 274" role="img" aria-labelledby="title desc"><title id="title">The two readouts of a frozen language model</title><desc id="desc">A causal GPT-2 stack produces a 50,257-way distribution per position. The probe reads the observed suffix or the last position.</desc>
+<rect x="0" y="0" width="860" height="274" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">The two readouts of a frozen language model</text>
+<rect x="27" y="116" width="146" height="66" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="100.0" y="148.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Byte-pair IDs</text>
+<text x="100.0" y="168.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">T positions</text>
+<polyline points="174.00,149.00 206.00,149.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="206.00,149.00 198.00,145.00 198.00,153.00" fill="#08685f"/>
+<rect x="208" y="103" width="208" height="90" rx="7" fill="#dceee6" stroke="none"/>
+<text x="312.0" y="147.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">12 decoder blocks</text>
+<text x="312.0" y="167.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">12 heads · width 768</text>
+<polyline points="416.00,149.00 456.00,149.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="456.00,149.00 448.00,145.00 448.00,153.00" fill="#08685f"/>
+<rect x="458" y="116" width="149" height="66" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="532.5" y="148.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Logits</text>
+<text x="532.5" y="168.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">T × 50,257</text>
+<polyline points="608.00,149.00 624.00,149.00 624.00,111.00 645.00,111.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="645.00,111.00 637.00,107.00 637.00,115.00" fill="#08685f"/>
+<polyline points="624.00,149.00 624.00,202.00 645.00,202.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="645.00,202.00 637.00,198.00 637.00,206.00" fill="#a84025"/>
+<rect x="647" y="85" width="186" height="53" rx="7" fill="#dceee6" stroke="none"/>
+<text x="740.0" y="110.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">First T − 1 rows</text>
+<text x="740.0" y="130.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">score observed tokens</text>
+<rect x="647" y="177" width="186" height="53" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="740.0" y="202.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Final row</text>
+<text x="740.0" y="222.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">rank continuations</text>
+<text x="28" y="239" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">Causal attention limits each position to its observed prefix.</text>
+</svg>

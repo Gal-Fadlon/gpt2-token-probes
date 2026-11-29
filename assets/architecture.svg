@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="322" viewBox="0 0 860 322" role="img" aria-labelledby="title desc"><title id="title">A logit row belongs to the following token</title><desc id="desc">Each observed token is scored from its prefix. The last row is reserved for ranking continuations.</desc>
+<rect x="0" y="0" width="860" height="322" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">A logit row belongs to the following token</text>
+<text x="28" y="99" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">PROMPT TOKENS IN ORDER</text>
+<rect x="28" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="63.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">The</text>
+<polyline points="63.00,150.00 63.00,163.00 140.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="140.00,190.00 133.77,183.58 131.13,191.13" fill="#08685f"/>
+<rect x="109" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="144.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">rain</text>
+<rect x="109" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="144.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">rain</text>
+<polyline points="144.00,150.00 144.00,163.00 221.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="221.00,190.00 214.77,183.58 212.13,191.13" fill="#08685f"/>
+<rect x="190" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="225.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">in</text>
+<rect x="190" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="225.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">in</text>
+<polyline points="225.00,150.00 225.00,163.00 302.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="302.00,190.00 295.77,183.58 293.13,191.13" fill="#08685f"/>
+<rect x="271" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="306.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Spain</text>
+<rect x="271" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="306.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Spain</text>
+<polyline points="306.00,150.00 306.00,163.00 383.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="383.00,190.00 376.77,183.58 374.13,191.13" fill="#08685f"/>
+<rect x="352" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="387.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">stays</text>
+<rect x="352" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="387.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">stays</text>
+<polyline points="387.00,150.00 387.00,163.00 464.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="464.00,190.00 457.77,183.58 455.13,191.13" fill="#08685f"/>
+<rect x="433" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="468.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">mainly</text>
+<rect x="433" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="468.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">mainly</text>
+<polyline points="468.00,150.00 468.00,163.00 545.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="545.00,190.00 538.77,183.58 536.13,191.13" fill="#08685f"/>
+<rect x="514" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="549.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">on</text>
+<rect x="514" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="549.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">on</text>
+<polyline points="549.00,150.00 549.00,163.00 626.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="626.00,190.00 619.77,183.58 617.13,191.13" fill="#08685f"/>
+<rect x="595" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="630.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">the</text>
+<rect x="595" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="630.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">the</text>
+<polyline points="630.00,150.00 630.00,163.00 707.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="707.00,190.00 700.77,183.58 698.13,191.13" fill="#08685f"/>
+<rect x="676" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="711.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">plain</text>
+<rect x="676" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="711.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">plain</text>
+<polyline points="711.00,150.00 711.00,163.00 788.00,190.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="788.00,190.00 781.77,183.58 779.13,191.13" fill="#08685f"/>
+<rect x="757" y="192" width="71" height="36" rx="7" fill="#dceee6" stroke="none"/>
+<text x="792.5" y="215.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">.</text>
+<rect x="757" y="110" width="71" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="792.5" y="134.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">.</text>
+<polyline points="792.00,149.00 792.00,168.00 836.00,168.00 836.00,251.00 798.00,251.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="798.00,251.00 806.00,255.00 806.00,247.00" fill="#a84025"/>
+<path d="M112,240 L789,240" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="29" y="218" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="650" fill="#46616a" text-anchor="start">Targets</text>
+<text x="30" y="276" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="650" fill="#08685f" text-anchor="start">Nine observed targets</text>
+<text x="30" y="302" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">Mean negative log probability → exp → perplexity</text>
+<text x="797" y="273" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="650" fill="#a84025" text-anchor="end">After the period</text>
+<text x="798" y="300" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="end">Rank an unobserved next token</text>
+</svg>
